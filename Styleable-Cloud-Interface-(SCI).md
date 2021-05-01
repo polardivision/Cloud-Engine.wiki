@@ -1,5 +1,3 @@
-# Styleable Cloud Interface (SCI)
-
 ## Elements
 - [Screen](./sci/screen.md "Screen Documentation")
 - [Panel](./sci/elements/panel.md "Panel Documentation")
