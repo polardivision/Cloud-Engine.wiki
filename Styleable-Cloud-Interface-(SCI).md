@@ -109,22 +109,33 @@ The Spacing property defines the minimal distance between the element and it's p
 
 ### Example
 ```xml
-<panel ... spacing="532p 0.3a " ...>
-  ...
-</panel>
-
-or
-
-<panel ... color="background" ...>
+<panel ... spacing="532p 0.3a" ...>
   ...
 </panel>
 ```
+Where the horizontal space would be 523 pixels and the vertical space would be 30% of the vertical window size.
+
+or
+
+```xml
+<panel ... spacing="20p max 20p 40p" ...>
+  ...
+</panel>
+```
+Where the horizontal space would be 20 pixels and the bottom distance would be 40 pixels and the top distance would be the maximal possible value that would not break the other rules.
 
 
 ## Clearance
 
-The Clearance property defines the distance between the element and it's corresponding working area (the area where child elements can be placed in).
+The Clearance property defines the distance between the element and it's corresponding working area (the area where child elements can be placed in). It accepts 4 values for left, top, right, bottom or 2 values for left-right and top-bottom or 1 value for all four sides. The value can be any numerical value described in [the documentation of properties](#properties). It **doesnt** allow the `max` value.
 
+### Example
+```xml
+<panel ... clearance="10p 20p" ...>
+  ...
+</panel>
+```
+Where an child elements upper left corner would start with and offset of 10 pixels on the x axis and 20 pixels on the y axis, if it isn't centered.
 
 ## Color
 
