@@ -1,8 +1,8 @@
 ## Elements
-- [Screen](./Screen "Screen Documentation")
+- [Screen](#screen "Screen Documentation")
 - [Panel](#panel "Panel Documentation")
-- [Button](./Button "Button Documentation")
-- [Toggle Button](./Toggle-Button "Toggle Button Documentation")
+- [Button](#button "Button Documentation")
+- [Toggle Button](#toggle-button "Toggle Button Documentation")
 
 ### Panel
 
