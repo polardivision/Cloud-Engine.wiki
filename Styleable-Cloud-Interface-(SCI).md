@@ -34,7 +34,7 @@ The **Panel** is a **Container Element**. This means that it has the ability to 
 
 ## Button
 
-The **Button** is not a **Container Element**. It can't contain any child elements.
+The **Button** is not a **Container Element**. It can only have a text element as a child.
 
 
 ### Supported Properties
