@@ -109,7 +109,7 @@ The Spacing property defines the minimal distance between the element and it's p
 
 ### Example
 ```xml
-<panel ... spacing="532p 0.3a" ...>
+<panel ... spacing="532p 0.3r" ...>
   ...
 </panel>
 ```
