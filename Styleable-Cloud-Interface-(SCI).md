@@ -115,7 +115,6 @@ The Spacing property defines the minimal distance between the element and it's p
 ```
 Where the horizontal space would be 523 pixels and the vertical space would be 30% of the vertical window size.
 
-or
 
 ```xml
 <panel ... spacing="20p max 20p 40p" ...>
@@ -137,6 +136,7 @@ The Clearance property defines the distance between the element and it's corresp
 ```
 Where an child elements upper left corner would start with and offset of 10 pixels on the x axis and 20 pixels on the y axis, if it isn't centered.
 
+
 ## Color
 
 The Color Property defines the background color of the element. It accepts RGB Colors, RGBA Colors or a reference to a color stored in the SCI's Color Set.
@@ -146,9 +146,9 @@ The Color Property defines the background color of the element. It accepts RGB C
 <panel ... color="0.3 0.4, 0.2" ...>
   ...
 </panel>
-
+```
 or
-
+```xml
 <panel ... color="background" ...>
   ...
 </panel>
