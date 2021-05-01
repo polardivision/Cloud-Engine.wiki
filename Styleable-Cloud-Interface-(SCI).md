@@ -1,5 +1,5 @@
 ## Elements
-- [Screen](./sci/screen.md "Screen Documentation")
-- [Panel](./sci/elements/panel.md "Panel Documentation")
-- [Button](./sci/elements/button.md "Button Documentation")
-- [Toggle Button](./sci/elements/toggle-button.md "Panel Documentation")
+- [Screen](./screen.md "Screen Documentation")
+- [Panel](./panel.md "Panel Documentation")
+- [Button](./button.md "Button Documentation")
+- [Toggle Button](./toggle-button.md "Panel Documentation")
