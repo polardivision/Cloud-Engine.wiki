@@ -1,9 +1,11 @@
+The **Panel** is a **Container Element**. This means that it has the ability to contain other elements.
+
 ### Supported Properties
-- [Spacing](./spacing.md)
-- [Clearance](./clearance.md)
-- [Color](./color.md)
-- [Overflow](./overflow.md)
-- [Display-Animation](./display-animation.md)
+- [Spacing](./Spacing)
+- [Clearance](./Clearance)
+- [Color](./Color)
+- [Overflow](./Overflow)
+- [Display-Animation](./Display-Animation)
 
 ### Planed Properties
 - Sound related properties
