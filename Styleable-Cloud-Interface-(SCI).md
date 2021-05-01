@@ -4,6 +4,10 @@
 - [Button](#button "Button Documentation")
 - [Toggle Button](#toggle-button "Toggle Button Documentation")
 
+
+---
+
+
 ### Panel
 
 The **Panel** is a **Container Element**. This means that it has the ability to contain other elements and has an opening and closening tag.
@@ -23,6 +27,10 @@ The **Panel** is a **Container Element**. This means that it has the ability to 
   <button spacing="10p" color="button-color" font-size="50p" click="event-name" display-animation="cool-slide-animation">
 </panel>
 ```
+
+
+---
+
 
 ### Button
 
