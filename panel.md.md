@@ -1,9 +1,9 @@
 ### Supported Properties
-- [Spacing](./properties/spacing.md)
-- [Clearance](./properties/clearance.md)
-- [Color](./properties/color.md)
-- [Overflow](./properties/overflow.md)
-- [Display-Animation](./properties/display-animation.md)
+- [Spacing](./spacing.md)
+- [Clearance](./clearance.md)
+- [Color](./color.md)
+- [Overflow](./overflow.md)
+- [Display-Animation](./display-animation.md)
 
 ### Planed Properties
 - Sound related properties
